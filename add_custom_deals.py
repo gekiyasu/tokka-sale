@@ -76,6 +76,9 @@ def fetch_product_deal(asin: str) -> ProductDeal:
         re.search(r'priceToPay[\s\S]{1,800}?class="a-price-whole">([0-9,]+)', price_section)
         or re.search(r'class="a-price-whole">([0-9,]+)', price_section)
         or re.search(r'"priceAmount"\s*:\s*([0-9]+(?:\.[0-9]+)?)', price_section)
+        or re.search(r'class="a-offscreen">[￥¥]\s*([0-9,]+)</span>', price_section)
+        or re.search(r'class="a-price-whole">([0-9,]+)', html)
+        or re.search(r'class="a-offscreen">[￥¥]\s*([0-9,]+)</span>', html)
     )
     if not price_match:
         raise ValueError(f"現在価格取得失敗: {asin}")
