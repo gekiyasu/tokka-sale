@@ -2,13 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gekiyasu.github.io/tokka-sale/index.html</loc>
-    <lastmod>2026-12-05T10:11:23+00:00</lastmod>
+    <lastmod>2026-12-05T10:57:00+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://gekiyasu.github.io/tokka-sale/deals/B0CJ4RRV24.html</loc>
+    <lastmod>2026-12-05T10:56:59+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://gekiyasu.github.io/tokka-sale/deals/B0F99FCSX7.html</loc>
-    <lastmod>2026-12-05T10:11:23+00:00</lastmod>
+    <lastmod>2026-12-05T10:11:58+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
